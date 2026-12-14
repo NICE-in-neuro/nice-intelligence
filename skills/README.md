@@ -1,7 +1,7 @@
 # Skills: the procedures, made mechanical
 
 The templates and docs in this repo are the *what and why* of the
-pattern. The four skills here are the *how, made mechanical* -- the
+pattern. The five skills here are the *how, made mechanical* -- the
 pattern's procedures with steps, packaged so an agent tool that supports
 skills triggers them off their own descriptions instead of relying on
 the model remembering to follow prose.
@@ -31,6 +31,9 @@ and that drift is a failure the source project already lived through.
 - **`session-brief/`** -- runs the project's own state scripts at
   session start (or assembles the same information from the files when
   no script exists) and summarizes, unexpected check failures first.
+- **`initialize/`** -- the one word to open a new thread with: loads the
+  session brief, the checks, `ETHOS.md` and a named sub-project's rules,
+  reports the constraints and assumptions, and stops for your go-ahead.
 - **`seed-mission/`** -- scaffolds a new parallel sub-project repo,
   including the one genuinely dangerous step: initializing git in the
   only order that is safe inside a cloud-synced folder. Bundles a
@@ -41,7 +44,7 @@ and that drift is a failure the source project already lived through.
 Copy the skill directories you want into your project's
 `.claude/skills/` (or your agent tool's equivalent):
 
-    cp -R stabilize decide session-brief seed-mission  <your-project>/.claude/skills/
+    cp -R stabilize decide session-brief initialize seed-mission  <your-project>/.claude/skills/
 
 Then read each `SKILL.md` once yourself. The skills reference your
 project's own files (`DECISIONS.md`, `OPEN.md`, `CLAUDE.md`,

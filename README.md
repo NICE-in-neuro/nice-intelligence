@@ -141,9 +141,9 @@ instance that has already degraded.
   person, a dispatch rule that makes the agent name the row it's
   applying, and hard rules about sourcing any standing claim the file
   makes about a specific person.
-- **[`skills/`](skills/)** -- the pattern's four procedures (stabilize,
-  decide, session-brief, seed-mission) as installable agent skills, for
-  tools that support them. Templates are the what-and-why; these are the
+- **[`skills/`](skills/)** -- the pattern's five procedures (stabilize,
+  decide, session-brief, initialize, seed-mission) as installable agent
+  skills, for tools that support them. Templates are the what-and-why; these are the
   how, made mechanical -- see `skills/README.md` for the division of
   labor and why both shapes ship.
 - **[`starter-kit/`](starter-kit/)** -- bare, uncommented versions of the
